@@ -38,7 +38,7 @@
 		<spring.version>7.1.0</spring.version>
 		<springboot.version>4.2.0</springboot.version>
 		<springjcl.version>6.2.19</springjcl.version>
-		<legacy-jackson.version>2.23.0</legacy-jackson.version>
+		<legacy-jackson.version>2.23.1</legacy-jackson.version>
 	</properties>
 
 	<dependencyManagement>
